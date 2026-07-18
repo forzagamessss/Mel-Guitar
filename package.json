@@ -1,0 +1,21 @@
+{
+  "name": "melstroy-guitar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Мобильная гитара Меллстрой",
+  "scripts": {
+    "build": "node scripts/build-web.mjs",
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "android:sync": "npm run build && npx cap sync android",
+    "android:debug": "npm run android:sync && cd android && gradlew.bat assembleDebug",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.6.8",
+    "@capacitor/core": "7.6.8"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.6.8",
+    "sharp": "0.34.3"
+  }
+}

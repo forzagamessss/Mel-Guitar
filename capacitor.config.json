@@ -1,0 +1,9 @@
+{
+  "appId": "com.forzagamessss.melguitar",
+  "appName": "Меллстрой",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#201A17"
+  }
+}

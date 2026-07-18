@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="pick" x1="340" y1="250" x2="720" y2="790">
+      <stop offset="0" stop-color="#FFDCC3"/>
+      <stop offset="1" stop-color="#FFB77D"/>
+    </linearGradient>
+  </defs>
+  <path d="M512 185c-158 0-267 102-238 254 26 136 121 298 238 390 117-92 212-254 238-390 29-152-80-254-238-254Z" fill="url(#pick)"/>
+  <circle cx="512" cy="491" r="98" fill="#512400"/>
+  <circle cx="512" cy="491" r="70" fill="#201A17"/>
+  <path d="M391 692h242" stroke="#512400" stroke-width="32" stroke-linecap="round"/>
+  <path d="M413 674v36M453 669v45M493 665v52M531 665v52M571 669v45M611 674v36" stroke="#FFDCC3" stroke-width="12" stroke-linecap="round"/>
+  <g stroke="#FFF8F3" stroke-linecap="round">
+    <path d="M431 259 460 694" stroke-width="11"/>
+    <path d="M464 243 481 694" stroke-width="9"/>
+    <path d="M496 236 501 694" stroke-width="8"/>
+    <path d="M528 236 523 694" stroke-width="7"/>
+    <path d="M560 243 543 694" stroke-width="6"/>
+    <path d="M593 259 564 694" stroke-width="5"/>
+  </g>
+</svg>

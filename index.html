@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#201a17">
+    <title>Меллстрой</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-glow"></div>
+        <div class="splash-stage" aria-hidden="true">
+            <svg class="splash-guitar" viewBox="0 0 180 320">
+                <defs>
+                    <linearGradient id="blackBody" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#343538"/>
+                        <stop offset=".4" stop-color="#111214"/>
+                        <stop offset="1" stop-color="#050506"/>
+                    </linearGradient>
+                    <linearGradient id="bridgeWood" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0" stop-color="#3c2418"/>
+                        <stop offset=".5" stop-color="#795039"/>
+                        <stop offset="1" stop-color="#2b1911"/>
+                    </linearGradient>
+                </defs>
+                <g class="guitar-head">
+                    <path d="M77 8Q90-2 103 8l5 8-4 42H76l-4-42z" fill="#161719" stroke="#77797b" stroke-width="1"/>
+                    <path d="M81 17q5-7 8 0v27q-4 7-8 0zM99 17q-5-7-8 0v27q4 7 8 0z" fill="#050506" stroke="#55575a"/>
+                    <g fill="#d7d0c3" stroke="#6e6659" stroke-width="1">
+                        <ellipse cx="70" cy="19" rx="5" ry="3"/><ellipse cx="110" cy="19" rx="5" ry="3"/>
+                        <ellipse cx="70" cy="33" rx="5" ry="3"/><ellipse cx="110" cy="33" rx="5" ry="3"/>
+                        <ellipse cx="72" cy="47" rx="5" ry="3"/><ellipse cx="108" cy="47" rx="5" ry="3"/>
+                    </g>
+                    <circle cx="90" cy="10" r="3.5" fill="none" stroke="#d4d4d4" stroke-width="1"/>
+                </g>
+                <path d="M78 54h24l5 129H73z" fill="#171719" stroke="#5e5f61" stroke-width="1"/>
+                <rect x="77" y="54" width="26" height="3" rx="1" fill="#f1eadb"/>
+                <g stroke="#c6c3b9" stroke-width="1" opacity=".8">
+                    <path d="M77 72h26M76 88h28M76 103h28M75 118h30M75 132h30M74 146h32M74 159h32M73 172h34"/>
+                </g>
+                <path d="M73 169C49 163 32 176 33 197c0 12 8 20 8 30 0 8-7 15-13 24-13 20-8 48 12 61 14 10 32 10 50 2 18 8 36 8 50-2 20-13 25-41 12-61-6-9-13-16-13-24 0-10 8-18 8-30 1-21-16-34-40-28z" fill="url(#blackBody)" stroke="#8c8d90" stroke-width="1.5"/>
+                <path d="M44 248c-9 18-1 43 17 53 13 7 29 6 39 1" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="90" cy="219" r="21" fill="#070708" stroke="#bbb5a8" stroke-width="1.2"/>
+                <circle cx="90" cy="219" r="17.5" fill="#1a0e0a" stroke="#d0c8bb" stroke-width="1"/>
+                <circle cx="90" cy="219" r="15" fill="#080504"/>
+                <path d="M65 276q25-6 50 0l-3 10H68z" fill="url(#bridgeWood)" stroke="#94755f" stroke-width="1"/>
+                <rect x="73" y="275" width="34" height="2.5" rx="1" fill="#eee5d3"/>
+                <g class="splash-strings" stroke="#f4f0e7" stroke-linecap="round">
+                    <path d="M82 15l3 270" stroke-width="1.2"/><path d="M85 15l3 270"/>
+                    <path d="M88 15l1 270" stroke-width=".85"/><path d="M92 15l-1 270" stroke-width=".75"/>
+                    <path d="M95 15l-3 270" stroke-width=".65"/><path d="M98 15l-3 270" stroke-width=".55"/>
+                </g>
+            </svg>
+            <span class="sound-wave wave-one"></span>
+            <span class="sound-wave wave-two"></span>
+            <span class="sound-wave wave-three"></span>
+        </div>
+        <div class="splash-copy">
+            <p class="eyebrow">КАРМАННАЯ ГИТАРА</p>
+            <h1>Меллстрой</h1>
+            <p>Живой звук в каждом касании</p>
+        </div>
+        <button id="splash-start-btn" class="start-button">
+            <span>Начать играть</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5 15 12l-6.5 6.5"/></svg>
+        </button>
+    </div>
+
+    <div id="main-app" class="app-container hidden">
+        <header class="top-app-bar">
+            <div>
+                <p class="overline">КАРМАННАЯ ГИТАРА</p>
+                <h1>Меллстрой</h1>
+            </div>
+            <button id="settings-btn" class="icon-button" aria-label="Открыть настройки">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M6 14v6"/>
+                    <circle cx="14" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>
+                </svg>
+            </button>
+        </header>
+
+        <section class="chord-section" aria-label="Выбор аккорда">
+            <div class="section-caption">
+                <span>Аккорд</span>
+                <strong id="current-chord-label">Открытый строй</strong>
+            </div>
+            <div class="chord-selector">
+                <button class="md3-chip active" data-chord="Open"><span class="chip-check">✓</span>Откр.</button>
+                <button class="md3-chip" data-chord="C">C</button>
+                <button class="md3-chip" data-chord="D">D</button>
+                <button class="md3-chip" data-chord="Dm">Dm</button>
+                <button class="md3-chip" data-chord="E">E</button>
+                <button class="md3-chip" data-chord="Em">Em</button>
+                <button class="md3-chip" data-chord="F">F</button>
+                <button class="md3-chip" data-chord="G">G</button>
+                <button class="md3-chip" data-chord="Am">Am</button>
+                <button class="md3-chip" data-chord="H7">H7</button>
+            </div>
+        </section>
+
+        <main class="instrument">
+            <div class="neck-header">
+                <span>Проведи по струнам</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M15 8l4 4-4 4"/></svg>
+            </div>
+            <div class="guitar-neck">
+                <div class="fret-markers" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="string-container" data-string="6"><span class="string-note">E</span><div class="pluck-glow"></div><div class="string string-6"></div></div>
+                <div class="string-container" data-string="5"><span class="string-note">A</span><div class="pluck-glow"></div><div class="string string-5"></div></div>
+                <div class="string-container" data-string="4"><span class="string-note">D</span><div class="pluck-glow"></div><div class="string string-4"></div></div>
+                <div class="string-container" data-string="3"><span class="string-note">G</span><div class="pluck-glow"></div><div class="string string-3"></div></div>
+                <div class="string-container" data-string="2"><span class="string-note">B</span><div class="pluck-glow"></div><div class="string string-2"></div></div>
+                <div class="string-container" data-string="1"><span class="string-note">E</span><div class="pluck-glow"></div><div class="string string-1"></div></div>
+            </div>
+        </main>
+    </div>
+
+    <div id="settings-dialog" class="sheet-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+        <section class="bottom-sheet">
+            <div class="sheet-handle"></div>
+            <div class="sheet-heading">
+                <div><p class="overline">ЗВУК И ВИД</p><h2 id="settings-title">Настройки</h2></div>
+                <button id="close-settings" class="icon-button close-button" aria-label="Закрыть настройки">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+                </button>
+            </div>
+            <div class="setting-card volume-card">
+                <div class="setting-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10zM16 9c1.5 1.7 1.5 4.3 0 6M18.5 6.5c3 3 3 8 0 11"/></svg>
+                </div>
+                <div class="setting-content">
+                    <div class="setting-label"><label for="volume-slider">Громкость</label><span id="volume-value">100%</span></div>
+                    <input type="range" id="volume-slider" min="0" max="100" value="100">
+                </div>
+            </div>
+            <div class="setting-card">
+                <div class="setting-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M5 8v8M16 5v14M19 8v8M12 3v18"/></svg>
+                </div>
+                <div class="setting-copy"><strong>Виброотклик</strong><span>Лёгкий отклик при касании</span></div>
+                <label class="md3-switch"><input type="checkbox" id="haptics-switch" checked><span></span></label>
+            </div>
+            <div class="setting-card">
+                <div class="setting-icon">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM8 6v12M12 6v12M16 6v12"/></svg>
+                </div>
+                <div class="setting-copy"><strong>Панель аккордов</strong><span>Показывать быстрый выбор</span></div>
+                <label class="md3-switch"><input type="checkbox" id="show-chords-switch" checked><span></span></label>
+            </div>
+            <div class="wood-picker">
+                <span>Отделка грифа</span>
+                <div class="wood-options">
+                    <button class="wood-swatch active" data-color="brown" aria-label="Орех"><i></i><span>Орех</span></button>
+                    <button class="wood-swatch" data-color="black" aria-label="Эбен"><i></i><span>Эбен</span></button>
+                    <button class="wood-swatch" data-color="light" aria-label="Клён"><i></i><span>Клён</span></button>
+                    <button class="wood-swatch melstroy-swatch" data-color="melstroy" aria-label="Мелстройность"><i></i><span>Мелстройность</span></button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

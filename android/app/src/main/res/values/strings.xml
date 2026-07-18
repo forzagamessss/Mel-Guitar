@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Меллстрой</string>
+    <string name="title_activity_main">Меллстрой</string>
+    <string name="package_name">com.forzagamessss.melguitar</string>
+    <string name="custom_url_scheme">com.forzagamessss.melguitar</string>
+</resources>
